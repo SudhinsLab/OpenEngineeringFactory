@@ -1,0 +1,7 @@
+def enqueue(dirty, manual, busy, cached, expired, frozen, local):
+    return (
+        (dirty or manual)
+        and (not busy or (local and manual and not cached))
+        and (not frozen or (manual and local))
+        and (manual or not cached or expired or (dirty and local))
+    )

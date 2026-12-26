@@ -1,0 +1,135 @@
+init ok
+validate ok
+create ready
+start active
+submit submitted
+check rejected
+status rejected
+start active
+export active
+import submitted
+check revision
+check verified
+review reviewed
+accept promotion
+promote reviewed
+accept accepted
+status accepted
+{
+  "base": "11fef324faa080fdd4fb99466ae96ac1ad7f3f43",
+  "candidate": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+  "evidence": {
+    "baseline": "11fef324faa080fdd4fb99466ae96ac1ad7f3f43",
+    "check": "integer-exact-v2",
+    "commit": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+    "contract": "34655aa9ffc38b9fbc7a821a41fada0ae947c3e9a8aee602d3159e3a5eed692e",
+    "sha256": "720fbfba608fb6f0d4e9d2192c62a729d6b91ef19a944258c1b8d8df5b4531d4"
+  },
+  "history": [
+    {
+      "action": "start",
+      "arg": null,
+      "evidence": null,
+      "phase": "active",
+      "reason": null
+    },
+    {
+      "action": "submit",
+      "arg": "3efc01223fcf3c4568daef627ccebb48e08bcf2a",
+      "evidence": null,
+      "phase": "submitted",
+      "reason": null
+    },
+    {
+      "action": "check",
+      "arg": null,
+      "evidence": null,
+      "phase": "rejected",
+      "reason": "criteria"
+    },
+    {
+      "action": "start",
+      "arg": null,
+      "evidence": null,
+      "phase": "active",
+      "reason": null
+    },
+    {
+      "action": "submit",
+      "arg": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+      "evidence": null,
+      "phase": "submitted",
+      "reason": null
+    },
+    {
+      "action": "check",
+      "arg": null,
+      "evidence": {
+        "baseline": "11fef324faa080fdd4fb99466ae96ac1ad7f3f43",
+        "check": "integer-exact-v2",
+        "commit": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+        "contract": "34655aa9ffc38b9fbc7a821a41fada0ae947c3e9a8aee602d3159e3a5eed692e",
+        "sha256": "720fbfba608fb6f0d4e9d2192c62a729d6b91ef19a944258c1b8d8df5b4531d4"
+      },
+      "phase": "verified",
+      "reason": null
+    },
+    {
+      "action": "review",
+      "arg": "mock",
+      "evidence": {
+        "baseline": "11fef324faa080fdd4fb99466ae96ac1ad7f3f43",
+        "check": "integer-exact-v2",
+        "commit": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+        "contract": "34655aa9ffc38b9fbc7a821a41fada0ae947c3e9a8aee602d3159e3a5eed692e",
+        "sha256": "720fbfba608fb6f0d4e9d2192c62a729d6b91ef19a944258c1b8d8df5b4531d4"
+      },
+      "phase": "reviewed",
+      "reason": null
+    },
+    {
+      "action": "promote",
+      "arg": null,
+      "evidence": {
+        "baseline": "11fef324faa080fdd4fb99466ae96ac1ad7f3f43",
+        "check": "integer-exact-v2",
+        "commit": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+        "contract": "34655aa9ffc38b9fbc7a821a41fada0ae947c3e9a8aee602d3159e3a5eed692e",
+        "sha256": "720fbfba608fb6f0d4e9d2192c62a729d6b91ef19a944258c1b8d8df5b4531d4"
+      },
+      "phase": "reviewed",
+      "reason": null
+    },
+    {
+      "action": "accept",
+      "arg": null,
+      "evidence": {
+        "baseline": "11fef324faa080fdd4fb99466ae96ac1ad7f3f43",
+        "check": "integer-exact-v2",
+        "commit": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+        "contract": "34655aa9ffc38b9fbc7a821a41fada0ae947c3e9a8aee602d3159e3a5eed692e",
+        "sha256": "720fbfba608fb6f0d4e9d2192c62a729d6b91ef19a944258c1b8d8df5b4531d4"
+      },
+      "phase": "accepted",
+      "reason": null
+    }
+  ],
+  "phase": "accepted",
+  "promoted": true,
+  "reviewer": "mock",
+  "task": {
+    "attempts": 2,
+    "expected": {
+      "cm": 100,
+      "mm": 1000
+    },
+    "goal": "Add cm per metre without breaking mm",
+    "id": "units-1",
+    "owner": "worker",
+    "proposal": "Try a table instead of computed conversions",
+    "review": "separate",
+    "scope": "units.json",
+    "version": 2
+  },
+  "used": 2
+}

@@ -1,0 +1,13 @@
+{
+  "version": 1, "objective": "Prevent unsupported revision matches.",
+  "exclude": "No network, no other file changes, no merge or publication.",
+  "stop": "Stop on ambiguous requirements or a moved baseline.",
+  "research": "", "risk": "elevated",
+  "roles": {
+    "supervise": {"session": "operator", "model": "codex"},
+    "research": {"session": "lab", "model": "unknown"},
+    "implement": {"session": "worker", "model": "codex"},
+    "review": {"session": "reviewer", "model": "codex"},
+    "learn": {"session": "operator", "model": "codex"}
+  }
+}

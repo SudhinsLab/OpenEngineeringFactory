@@ -1,0 +1,1 @@
+Require a trigger and apply each restriction independently. Only local manual requests without a cache bypass busy. Frozen catalogs require local manual requests, and a fresh cache allows automatic refresh only when dirty and local.

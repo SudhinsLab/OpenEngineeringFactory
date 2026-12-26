@@ -1,0 +1,6 @@
+tree 9313f33a8ad36b1d40670e0c3e77e89d9f79bc12
+parent eb59ea3e1ae9d42f689adb86f34e493364648f85
+author Trial <trial@localhost> 1797524995 +0100
+committer Trial <trial@localhost> 1797524995 +0100
+
+Reject missing and empty revisions before matching

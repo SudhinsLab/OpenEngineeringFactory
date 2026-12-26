@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "objective": "Keep offline conversions consistent across consumers.",
+  "exclude": "No generated files, publishing, changes to tests or deployment.",
+  "stop": "Stop on ambiguous units or changes to main.",
+  "research": "Does an extra conversion survive a subset check?",
+  "risk": "routine",
+  "roles": {
+    "supervise": {"session": "lead", "model": "example"},
+    "research": {"session": "lab", "model": "example"},
+    "implement": {"session": "worker", "model": "example"},
+    "review": {"session": "reviewer", "model": "example"},
+    "learn": {"session": "lead", "model": "example"}
+  }
+}

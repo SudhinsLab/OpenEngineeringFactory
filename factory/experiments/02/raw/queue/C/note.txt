@@ -1,0 +1,1 @@
+Correct as drafted. Dirty or manual triggers a request. Only local manual requests can refresh frozen catalogs or bypass busy, and bypassing busy also requires no cache. Fresh cache allows only manual or dirty local requests. Expiry is irrelevant without a cache.

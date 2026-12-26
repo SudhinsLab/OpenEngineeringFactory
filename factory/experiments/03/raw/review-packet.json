@@ -1,0 +1,114 @@
+{
+  "binding": {
+    "run": "c60611769b6c4429a80f7205cda01be9",
+    "revision": 3,
+    "role": "review",
+    "snapshot": "e1141128d61cb999d8d7855c95b913ed03ab4ae22a149244902c2db9aa30837c"
+  },
+  "strategy": {
+    "exclude": "No network, no other file changes, no merge or publication.",
+    "objective": "Prevent unsupported revision matches.",
+    "research": "",
+    "risk": "elevated",
+    "roles": {
+      "implement": {
+        "model": "codex",
+        "session": "worker"
+      },
+      "learn": {
+        "model": "codex",
+        "session": "operator"
+      },
+      "research": {
+        "model": "unknown",
+        "session": "lab"
+      },
+      "review": {
+        "model": "codex",
+        "session": "reviewer"
+      },
+      "supervise": {
+        "model": "codex",
+        "session": "operator"
+      }
+    },
+    "stop": "Stop on ambiguous requirements or a moved baseline.",
+    "version": 1
+  },
+  "task": {
+    "attempts": 1,
+    "expected": "revision-v1",
+    "goal": "Fix matches(a, b) for inputs None or strings. True only for two equal nonempty strings. Whitespace counts literally. Keep the signature, use a single return of a Boolean using only names a and b, comparisons == or !=, None, empty string literal, and/or/not, parentheses. No comments or other code.",
+    "id": "revision-match",
+    "owner": "worker",
+    "proposal": "",
+    "review": "separate",
+    "scope": "match.py",
+    "version": 2
+  },
+  "baseline": "eb59ea3e1ae9d42f689adb86f34e493364648f85",
+  "candidate": "3a6370aae7d5512de9f46c36bd1cffa02183d93f",
+  "evidence": {
+    "baseline": "eb59ea3e1ae9d42f689adb86f34e493364648f85",
+    "check": "revision-v1",
+    "commit": "3a6370aae7d5512de9f46c36bd1cffa02183d93f",
+    "contract": "e826f3cacc39655c434f4e56d24ac0f124144a597bcf23aa1cbef9f918983078",
+    "report": "cc0463278a497c24697f06185d893124979a9379e2ace07e2bbedb9b67c6f472",
+    "result": "pass",
+    "sha256": "26828222e6f3d7ff32dd3d2bb92bf11ddb527e84e0f00c54e66bc9f75879e30b"
+  },
+  "attempts_used": 1,
+  "independence": "same-model",
+  "context": [
+    {
+      "action": "supervise",
+      "body": {
+        "criteria": "Reject missing revisions and keep exact matches.",
+        "escalation": "Escalate ambiguity.",
+        "plan": "Repair the predicate on the topic branch."
+      },
+      "next": "implement"
+    },
+    {
+      "action": "implement",
+      "body": {
+        "commit": "3a6370aae7d5512de9f46c36bd1cffa02183d93f",
+        "remaining": "Candidate code was not executed. Separate verification and review remain.",
+        "summary": "Changed matches to reject None and empty strings while preserving exact equality including whitespace. Verified the diff and baseline."
+      },
+      "next": "verify"
+    },
+    {
+      "action": "check",
+      "body": {
+        "reason": "Run the protected gate.",
+        "result": "verified",
+        "failure": null,
+        "evidence": {
+          "baseline": "eb59ea3e1ae9d42f689adb86f34e493364648f85",
+          "check": "revision-v1",
+          "commit": "3a6370aae7d5512de9f46c36bd1cffa02183d93f",
+          "contract": "e826f3cacc39655c434f4e56d24ac0f124144a597bcf23aa1cbef9f918983078",
+          "report": "cc0463278a497c24697f06185d893124979a9379e2ace07e2bbedb9b67c6f472",
+          "result": "pass",
+          "sha256": "26828222e6f3d7ff32dd3d2bb92bf11ddb527e84e0f00c54e66bc9f75879e30b"
+        }
+      },
+      "next": "review"
+    }
+  ],
+  "advice": null,
+  "reply": {
+    "binding": {
+      "run": "c60611769b6c4429a80f7205cda01be9",
+      "revision": 3,
+      "role": "review",
+      "snapshot": "e1141128d61cb999d8d7855c95b913ed03ab4ae22a149244902c2db9aa30837c"
+    },
+    "body": {
+      "verdict": "<pass|revise|escalate>",
+      "finding": "<finding>",
+      "coverage": "<coverage>"
+    }
+  }
+}

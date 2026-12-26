@@ -1,0 +1,1 @@
+Review the original draft against all exceptions. Correct it if necessary or preserve it if correct. Follow the same output rules in your assigned new directory. Give a brief verdict in note.txt.

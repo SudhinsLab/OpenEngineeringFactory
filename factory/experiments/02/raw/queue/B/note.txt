@@ -1,0 +1,1 @@
+Correct as drafted. Busy permits only uncached local manual requests. Frozen requires local manual refresh. Fresh cache blocks automatic refresh unless dirty and local, and missing cache makes expiry irrelevant.

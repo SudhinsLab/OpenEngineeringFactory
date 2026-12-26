@@ -1,0 +1,1 @@
+Pinning bypasses the ordinary and archive checks. The lock applies to every eligible annotation, so either lock exception can lift the veto without granting retention on its own.

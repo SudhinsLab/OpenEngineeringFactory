@@ -1,0 +1,6 @@
+{"accepted": true, "arm": "A", "changed": false, "code_bytes": 285, "elapsed_proxy": 16.5, "errors": 0, "input_bytes": 1074, "interface": true, "lost": 0, "note_bytes": 233, "task": "queue", "total": 128, "wrong": []}
+{"accepted": true, "arm": "B", "changed": false, "code_bytes": 285, "elapsed_proxy": 12.836, "errors": 0, "input_bytes": 1555, "interface": true, "lost": 0, "note_bytes": 212, "task": "queue", "total": 128, "wrong": []}
+{"accepted": true, "arm": "C", "changed": false, "code_bytes": 285, "elapsed_proxy": 24.652, "errors": 0, "input_bytes": 1555, "interface": true, "lost": 0, "note_bytes": 264, "task": "queue", "total": 128, "wrong": []}
+{"accepted": true, "arm": "A", "changed": false, "code_bytes": 365, "elapsed_proxy": 20.344, "errors": 0, "input_bytes": 1315, "interface": true, "lost": 0, "note_bytes": 179, "task": "merge", "total": 256, "wrong": []}
+{"accepted": true, "arm": "B", "changed": false, "code_bytes": 365, "elapsed_proxy": 16.857, "errors": 0, "input_bytes": 1876, "interface": true, "lost": 0, "note_bytes": 217, "task": "merge", "total": 256, "wrong": []}
+{"accepted": true, "arm": "C", "changed": false, "code_bytes": 365, "elapsed_proxy": 22.716, "errors": 0, "input_bytes": 1876, "interface": true, "lost": 0, "note_bytes": 214, "task": "merge", "total": 256, "wrong": []}

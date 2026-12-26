@@ -1,0 +1,6 @@
+{
+  "version": 2, "id": "revision-match", "owner": "worker",
+  "goal": "Fix matches(a, b) for inputs None or strings. True only for two equal nonempty strings. Whitespace counts literally. Keep the signature, use a single return of a Boolean using only names a and b, comparisons == or !=, None, empty string literal, and/or/not, parentheses. No comments or other code.",
+  "scope": "match.py", "expected": "revision-v1", "attempts": 1,
+  "review": "separate", "proposal": ""
+}
