@@ -1,0 +1,1 @@
+Correct as written. Pinned annotations bypass archive restrictions. Archived unpinned annotations require both an edit and a remote conflict. The lock exceptions only lift the veto for otherwise eligible annotations.

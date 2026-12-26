@@ -1,0 +1,8 @@
+def retain(pinned, archived, edited, remote, conflict, synced, stale, locked):
+    return (
+        (pinned or (
+            ((edited and (not synced or stale)) or (remote and conflict))
+            and (not archived or (edited and remote and conflict))
+        ))
+        and (not locked or (pinned and not conflict) or (edited and conflict and not remote))
+    )

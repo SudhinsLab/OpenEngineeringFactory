@@ -1,0 +1,44 @@
+[
+  {
+    "task": "queue",
+    "arm": "A",
+    "session": "queue-a",
+    "dispatch_marker": 1797524732.3210533,
+    "last_write": 1797524748.8214667
+  },
+  {
+    "task": "queue",
+    "arm": "B",
+    "session": "queue-a",
+    "dispatch_marker": 1797524760.1288233,
+    "last_write": 1797524772.9646611
+  },
+  {
+    "task": "queue",
+    "arm": "C",
+    "session": "queue-c",
+    "dispatch_marker": 1797524773.0556731,
+    "last_write": 1797524797.708063
+  },
+  {
+    "task": "merge",
+    "arm": "A",
+    "session": "merge-a",
+    "dispatch_marker": 1797524732.3211393,
+    "last_write": 1797524752.665366
+  },
+  {
+    "task": "merge",
+    "arm": "B",
+    "session": "merge-a",
+    "dispatch_marker": 1797524773.0557778,
+    "last_write": 1797524789.912835
+  },
+  {
+    "task": "merge",
+    "arm": "C",
+    "session": "merge-c",
+    "dispatch_marker": 1797524760.1289256,
+    "last_write": 1797524782.8447928
+  }
+]

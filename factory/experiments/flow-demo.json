@@ -1,0 +1,25 @@
+{
+  "actions": [
+    "supervise",
+    "research",
+    "use",
+    "implement",
+    "check",
+    "retry",
+    "implement",
+    "check",
+    "review",
+    "accept",
+    "learn",
+    "retain"
+  ],
+  "candidate": "63e47eab0affbc4aadb58d72f0c53810888a4e39",
+  "phase": "accepted",
+  "attempts": 2,
+  "adopted": {
+    "counterexample": "A negative km entry passed a subset check.",
+    "evidence": "d482b6f63493ea2eacd41bc2dc931ebbb24d62f469ad2d0093e6036fc2a3b65a",
+    "lesson": "Check unexpected keys."
+  },
+  "research": "{\"exact\": false, \"subset\": true}"
+}

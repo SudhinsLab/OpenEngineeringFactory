@@ -1,0 +1,6 @@
+Replace the placeholder with a Python predicate deciding whether to retain a draft annotation in an offline notebook.
+def retain(pinned, archived, edited, remote, conflict, synced, stale, locked):
+    return False
+
+Pinned annotations are retained regardless of the other rules except the final locked veto. For unpinned annotations, retain edits that have not synced or have become stale, as well as remote conflicts even when unedited. However an archived unpinned annotation requires BOTH an edit and a remote conflict in addition to the usual criteria. Final locked veto: when locked, discard everything except pinned annotations with no conflict and edits with a conflict that is local (remote is false). These exceptions only lift the veto and cannot otherwise grant retention.
+All inputs are independent booleans. Keep exactly the given function signature. Use exactly one return statement with only named parameters, True, False, parentheses, and Python and/or/not operators. No assignments, calls, annotations, comments or other code. Work offline. Write only solution.py containing the function, and note.txt containing a one-line rationale (maximum 300 characters). Do not inspect other files or use network, agents or hidden tests. Local calculations in memory allowed. One submission. No test feedback.

@@ -1,0 +1,2 @@
+def matches(a, b):
+    return a != None and a != "" and a == b

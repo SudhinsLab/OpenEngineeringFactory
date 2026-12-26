@@ -1,0 +1,1 @@
+Correct as drafted. Archived unpinned items require both an edit and a remote conflict. The lock exceptions for conflict-free pins and locally conflicted edits only lift the veto after ordinary eligibility is met.

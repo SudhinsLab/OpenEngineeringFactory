@@ -1,105 +1,80 @@
-# OEF Clarify
+# OpenEngineeringFactory
 
-**0.5.0-rc.1 · Frozen M5 research preview**
+**Let AI agents do engineering work without letting them approve it.**
 
-When two proposed changes disagree, would either work under every
-interpretation of the ticket? Could a small change satisfy both? If the
-choice still matters, which question should the owner answer first?
+OpenEngineeringFactory (OEF) is a small reference architecture for one person
+who works with several AI agents. An agent receives a task as plain files and
+returns files. OEF turns them into one exact Git commit, checks it, and waits for
+your decision. It works with any chat or terminal agent because the interface is
+a folder.
 
-Clarify compares bounded JSON observations locally. It works with drafts
-from people or different coding assistants. The owner defines the rules
-and supplies the evidence. No model, account, network or installation is
-required. It never runs the submitted changes, grants approval or merges.
+> **Research preview.** The code works and is tested, but it supports only two
+> narrow kinds of tasks. It is not ready for production use.
 
-Active research and development concluded on 17 December 2026.
-Read the [final technical report](TECHNICAL_REPORT.md) for experiments
-and negative results, and the [release record](RELEASE.md) for verification.
-There is no independent verdict on this candidate or measured improvement
-in agent reliability, productivity or coordination time.
+```mermaid
+flowchart LR
+  T[You define the task] --> W[Agent edits files]
+  W --> C[OEF checks the exact commit]
+  C -->|fail| W
+  C -->|pass| R[Optional second agent reviews]
+  R --> D[You decide]
+  D --> M[main advances]
+```
 
-## Try it in a minute
+## Try it
 
-Use Python 3.9 or later. Run these commands from the extracted directory
-in a POSIX shell. Use a fresh private directory for outputs.
+You need Python 3.9 or later, Git 2.28 or later, and Linux or macOS. There is
+nothing to install and no model account is needed.
 
 ```sh
-d=starter/clarify/image
-work=$(mktemp -d)
-preview_case() {
-    python3 -Es clarify.py "$d/contract.json" "$d/base.json" web="$d/web.json" print="$d/print.json" "$@"
-}
-preview_case > "$work/report.json"
-preview_case --verify "$work/report.json" --summary
-preview_case --draft > "$work/shared.json"
-preview_case shared="$work/shared.json" --summary
+git clone https://github.com/SudhinsLab/OpenEngineeringFactory.git
+cd OpenEngineeringFactory/factory
+python3 -Es pilot.py
 ```
 
-The example is fictional. Two clients accept different image settings.
-Neither submitted configuration works for both. The smallest shared
-revision keeps the print draft's width and PNG format and enables alpha.
-The recomputed result lists the new configuration for review. After owner review, `preview_case --verify "$work/report.json" --hint`
-projects field names and a candidate label. Review this locally before
-sharing. Even one field name may reveal a decision.
+The scripted demo repairs a SQL query in a temporary repository, checks it,
+approves it and advances the temporary `main` branch. The last line starts with
+`Integrated`. To hand a task to a real agent, follow the
+[operator guide](docs/guide.md).
 
-## When the owner must decide
+## What it does
 
-In a rounding task, the available rules disagree about half cents.
-A second question about refunds is irrelevant to the two outputs.
-This example simulates an owner choosing half-up.
+- **Freezes the task.** Goal, allowed files and baseline are fixed before work starts.
+- **Refuses stale work.** Every reply is bound to the current state.
+- **Checks independently.** The agent never chooses or runs the verifier.
+- **Keeps you in charge.** No agent message can approve or integrate a change.
+- **Survives handoffs.** A new session can continue without the old chat history.
 
-```sh
-d=starter/clarify
-work=$(mktemp -d)
-rounding_case() {
-    python3 -Es clarify.py "$d/report.json" "$d/base.json" even="$d/even.json" up="$d/up.json" "$@"
-}
-rounding_case > "$work/prior.json"
-rounding_case --verify "$work/prior.json" --summary
-rounding_case --verify "$work/prior.json" --respond yes > "$work/answers.json"
-rounding_case --answers "$work/answers.json" --summary
-```
+## What it does not do
 
-Stop if neither answer captures the requirement. Revise the rules and
-start again. Use fresh output filenames. Shell redirection can truncate
-an input before the program starts.
+- It does not start agents, schedule them or isolate them from your computer.
+- It handles exact JSON tables and one example SQL repair, not arbitrary code.
+- It has not been shown to save time or improve reliability. In a
+  [small pilot](factory/experiments/02/report.md), a second reviewer changed
+  nothing because both first drafts were already correct.
 
-## Embed the library
+## In this repository
 
-With this directory on the trusted Python import path:
+|Folder|Contents|
+|---|---|
+|[`factory/`](factory/)|The reference implementation, demos, tests and experiments|
+|[`clarify/`](clarify/)|OEF Clarify 0.5.0-rc.1, a separate library for comparing drafts when requirements are ambiguous|
+|[`docs/`](docs/)|[Operator guide](docs/guide.md), [role workflow](docs/workflow.md), [papers](docs/papers/) and [sources](docs/sources.md)|
 
-```python
-import json
-from pathlib import Path
-from clarify import evaluate
+Start with [ARCHITECTURE.md](ARCHITECTURE.md) for the design. The Clarify files
+are the unchanged files of tag `v0.5.0-rc.1`, moved into their own folder.
 
-folder = Path("starter/clarify/image")
-report = json.loads(evaluate(
-    (folder / "contract.json").read_bytes(),
-    (folder / "base.json").read_bytes(),
-    {k: (folder / (k + ".json")).read_bytes() for k in ("web", "print")}
-))
-assert report["common_output"]["target"] == {"alpha": True}
-```
+## Where it could go
 
-A successful call or a review outcome never authorizes release. Use
-only evidence collected by an independent trusted evaluator for code.
-See [Protocol and migration](ARCHITECTURE.md) for answers and records.
+- An adapter that runs a project's own tests inside a sandbox
+- More task types behind the same contract
+- Example handoffs for common coding agents
 
-## Audit and use
+These are ideas, not commitments. Issues and small pull requests are welcome.
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-- [Architecture and contract](ARCHITECTURE.md) covers the algorithm,
-  field rules, report, constraints and migration.
-- [Evidence and limitations](EVIDENCE.md) explains the finite experiments
-  and prior work. There is no claim of measured human savings.
-- [Security and review](SECURITY.md) explains trust assumptions, private
-  output and contribution guidance.
+## License
 
-Run `python3 -Es -m unittest -v test_distribution` from this directory.
-The supplied SHA256SUMS covers the payload apart from the checksum file.
-On macOS run `shasum -a 256 -c SHA256SUMS`. On Linux use
-`sha256sum -c SHA256SUMS`. Check the external archive digest separately.
-
-The frozen distribution includes original code, documentation and synthetic
-fixtures. The Python interpreter is an external prerequisite. No
-third-party packages are bundled. See the [attribution record](NOTICE). The standalone distribution is licensed under
-[Apache-2.0](LICENSE). See [CHANGELOG.md](CHANGELOG.md).
+[Apache-2.0](LICENSE). AI assistance was used in development and review. See
+[NOTICE](NOTICE). This project is not affiliated with other projects that use the
+name OEF.

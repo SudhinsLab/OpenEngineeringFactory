@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "id": "units-1",
+  "owner": "worker",
+  "goal": "Add cm per metre without breaking mm",
+  "scope": "units.json",
+  "expected": {"cm": 100, "mm": 1000},
+  "attempts": 2,
+  "review": "separate",
+  "proposal": "Try a table instead of computed conversions"
+}

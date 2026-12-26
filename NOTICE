@@ -1,11 +1,9 @@
-OEF Clarify 0.5.0-rc.1
-Open Engineering Factory project · 2026
+OpenEngineeringFactory
+Copyright 2026 The OpenEngineeringFactory authors
 
-This distribution contains the project's Python implementation,
-synthetic fixtures, tests and documentation under Apache License 2.0.
-See LICENSE for the complete terms. Python is an external prerequisite.
-No third-party source, solver, agent runtime or audit suite is bundled.
+Licensed under the Apache License, Version 2.0. See LICENSE.
 
-The project used AI assistance in development and review. Prior work
-is credited in TECHNICAL_REPORT.md and EVIDENCE.md. References identify
-antecedents and comparisons. They imply no affiliation or endorsement.
+Python, Git, SQLite and OpenSSH are external prerequisites. No third-party
+source code is bundled. AI assistance was used in development and review.
+The papers and docs/sources.md credit prior work. These references do not
+imply affiliation or endorsement.

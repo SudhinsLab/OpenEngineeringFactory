@@ -1,0 +1,6 @@
+Replace the placeholder with a Python predicate deciding whether to enqueue an offline catalog refresh.
+def enqueue(dirty, manual, busy, cached, expired, frozen, local):
+    return False
+
+A refresh needs a dirty catalog or manual request. Busy always blocks, except that local manual refresh can proceed while busy if there is no cached copy. A frozen catalog can only be refreshed manually and locally. A fresh cached copy suppresses automatic refresh unless the catalog is dirty AND local. An expired flag on a missing cache has no effect.
+All inputs are independent booleans. Keep exactly the given function signature. Use exactly one return statement with only named parameters, True, False, parentheses, and Python and/or/not operators. No assignments, calls, annotations, comments or other code. Work offline. Write only solution.py containing the function, and note.txt containing a one-line rationale (maximum 300 characters). Do not inspect other files or use network, agents or hidden tests. Local calculations in memory allowed. One submission. No test feedback.
