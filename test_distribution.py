@@ -1,3 +1,5 @@
+# OpenEngineeringFactory (OEF) · Clarify
+# Exercise the standalone Clarify decision model and command line interface.
 """Standalone controls. Run with python3 -Es -m unittest test_distribution."""
 import itertools
 from pathlib import Path

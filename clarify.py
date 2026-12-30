@@ -1,3 +1,5 @@
+# OpenEngineeringFactory (OEF) · Clarify
+# Compare proposed JSON outputs against the policies supplied by the operator.
 """Read-only decision support for finite sets of JSON observations."""
 import argparse
 from functools import lru_cache

@@ -1,6 +1,14 @@
-# OEF Clarify
+# OpenEngineeringFactory (OEF)
 
-**0.5.0-rc.1 · Frozen M5 research preview**
+OEF helps one person coordinate planning, implementation and review
+across AI agents. The operator decides which changes to accept.
+
+[Explore the multi-agent architecture](https://github.com/SudhinsLab/OpenEngineeringFactory/tree/architecture) · [Run the workflow](https://github.com/SudhinsLab/OpenEngineeringFactory/blob/architecture/docs/guide.md) · [Project overview](.github/README.md)
+
+## Clarify decisions when agents disagree
+
+This directory contains OEF Clarify, the component that compares proposed
+outputs against explicit requirements.
 
 When two proposed changes disagree, would either work under every
 interpretation of the ticket? Could a small change satisfy both? If the
@@ -11,7 +19,9 @@ from people or different coding assistants. The owner defines the rules
 and supplies the evidence. No model, account, network or installation is
 required. It never runs the submitted changes, grants approval or merges.
 
-Active research and development concluded on 17 December 2026.
+OpenEngineeringFactory is under active development. The
+[Clarify 0.5.0-rc.1 release](https://github.com/SudhinsLab/OpenEngineeringFactory/tree/v0.5.0-rc.1)
+records one completed research milestone from 17 December 2026.
 Read the [final technical report](TECHNICAL_REPORT.md) for experiments
 and negative results, and the [release record](RELEASE.md) for verification.
 There is no independent verdict on this candidate or measured improvement
@@ -95,11 +105,13 @@ See [Protocol and migration](ARCHITECTURE.md) for answers and records.
   output and contribution guidance.
 
 Run `python3 -Es -m unittest -v test_distribution` from this directory.
-The supplied SHA256SUMS covers the payload apart from the checksum file.
+SHA256SUMS covers the 19 standalone component files in this checkout.
+The GitHub project overview is separate. Use the tagged files and their
+own manifest when reproducing the original release.
 On macOS run `shasum -a 256 -c SHA256SUMS`. On Linux use
 `sha256sum -c SHA256SUMS`. Check the external archive digest separately.
 
-The frozen distribution includes original code, documentation and synthetic
+The standalone component includes original code, documentation and synthetic
 fixtures. The Python interpreter is an external prerequisite. No
 third-party packages are bundled. See the [attribution record](NOTICE). The standalone distribution is licensed under
 [Apache-2.0](LICENSE). See [CHANGELOG.md](CHANGELOG.md).

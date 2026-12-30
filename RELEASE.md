@@ -1,10 +1,13 @@
-# OEF Clarify 0.5.0-rc.1 · Frozen research preview
+# OpenEngineeringFactory · Clarify release verification
+
+This record applies to [the tagged Clarify package](https://github.com/SudhinsLab/OpenEngineeringFactory/tree/v0.5.0-rc.1).
+For ongoing development, see the [project overview](.github/README.md).
 
 17 December 2026 · Tag `v0.5.0-rc.1` · Report protocol `oef-clarify-3`
 
-This is the closing snapshot of the M5 component. It accepts explicit
+This version records the M5 milestone for Clarify. It accepts explicit
 policies and staged JSON observations and runs offline. It has no
-authority to integrate changes. No further development is scheduled.
+authority to integrate changes. The steps below refer to the release tag.
 
 ## What to verify
 

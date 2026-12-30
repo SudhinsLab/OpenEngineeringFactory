@@ -1,4 +1,7 @@
-# Security policy
+# OpenEngineeringFactory · Security policy
+
+The guidance below covers the standalone Clarify component. For the
+agent handoff and Git workflow, see the [architecture security policy](https://github.com/SudhinsLab/OpenEngineeringFactory/blob/architecture/SECURITY.md).
 
 ## Private reporting
 
@@ -13,7 +16,7 @@ For a privately supplied review copy, use the existing private channel.
 
 ## Trust assumptions
 
-This preview assumes a trusted operator, Python installation, working
+Clarify assumes a trusted operator, Python installation, working
 directory, storage and invocation. Inputs are staged immutable data for
 the duration of a run. Keep candidate programs, test collection and
 review files separate. The CLI has no sandbox or authenticated store.

@@ -1,4 +1,7 @@
-# What the preview establishes
+# OpenEngineeringFactory · Evidence for Clarify
+
+These results concern the decision model. The [coordination experiments](https://github.com/SudhinsLab/OpenEngineeringFactory/tree/architecture/docs/papers)
+address the broader workflow.
 
 The binary-pair and four-interpretation tests are deterministic software
 checks. They exercise synthetic examples chosen to make complete enumeration

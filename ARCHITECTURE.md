@@ -1,4 +1,8 @@
-# OEF Clarify reference architecture
+# OpenEngineeringFactory · Clarify decision model
+
+[OEF's multi-agent workflow](https://github.com/SudhinsLab/OpenEngineeringFactory/blob/architecture/ARCHITECTURE.md)
+covers role handoffs, verification and human approval. This document
+describes the separate decision model for comparing JSON observations.
 
 Version 0.5.0-rc.1 · Decision report oef-clarify-3 · 17 December 2026
 

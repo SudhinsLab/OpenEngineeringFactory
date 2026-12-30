@@ -1,4 +1,9 @@
-# OEF Clarify · Final technical report
+# OpenEngineeringFactory · Clarify technical report
+
+> This historical report documents the 17 December 2026 study of one
+> OEF component. See the [project overview](.github/README.md) for the
+> current development scope and the [original report](https://github.com/SudhinsLab/OpenEngineeringFactory/blob/v0.5.0-rc.1/TECHNICAL_REPORT.md)
+> for the text as released.
 
 **Open Engineering Factory · M5 · 0.5.0-rc.1 · 17 December 2026**
 Research closure. Project-authored engineering report. No peer review or independent M5 verdict.

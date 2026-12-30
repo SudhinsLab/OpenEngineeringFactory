@@ -1,4 +1,11 @@
-# Release history
+# OpenEngineeringFactory · Change history
+
+## Current development
+
+The project overview now links the multi-agent architecture and the
+standalone Clarify component. Documentation and example formatting have
+changed. The decision logic and test behavior are unchanged. Use the
+tagged release for the original file checksums.
 
 ## 0.5.0-rc.1 · 2026-12-17
 
