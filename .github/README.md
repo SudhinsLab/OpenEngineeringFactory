@@ -54,8 +54,9 @@ The public reference workflow supports exact JSON tables and a sample SQL
 repair. You run the agents and transfer their work. OEF assumes a trusted
 local environment. The experiments have yet to establish time or cost savings.
 
-The files on `main` preserve the standalone **OEF Clarify** component.
-Its frozen M5 milestone applies to that component. For the original package,
+OpenEngineeringFactory is under active development. The `main` branch
+includes **OEF Clarify**, the component for comparing proposed outputs.
+For the original standalone release,
 see [v0.5.0-rc.1](https://github.com/SudhinsLab/OpenEngineeringFactory/tree/v0.5.0-rc.1)
 and the [technical report](https://github.com/SudhinsLab/OpenEngineeringFactory/blob/v0.5.0-rc.1/TECHNICAL_REPORT.md).
 
