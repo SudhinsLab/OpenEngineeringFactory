@@ -1,24 +1,52 @@
 {
   "task": "preview-export",
-  "questions": {"archive": "Must the preview also serve as the archive copy?"},
+  "questions": {
+    "archive": "Must the preview also serve as the archive copy?"
+  },
   "policies": {
     "browser": {
-      "answers": {"archive": false},
-      "allow": {"width": [800, 1200]},
+      "answers": {
+        "archive": false
+      },
+      "allow": {
+        "width": [
+          800,
+          1200
+        ]
+      },
       "tables": {
         "encoding": [
-          {"format": "jpeg", "alpha": false},
-          {"format": "png", "alpha": true}
+          {
+            "format": "jpeg",
+            "alpha": false
+          },
+          {
+            "format": "png",
+            "alpha": true
+          }
         ]
       }
     },
     "archive": {
-      "answers": {"archive": true},
-      "allow": {"width": [1200, 1600]},
+      "answers": {
+        "archive": true
+      },
+      "allow": {
+        "width": [
+          1200,
+          1600
+        ]
+      },
       "tables": {
         "encoding": [
-          {"format": "png", "alpha": false},
-          {"format": "png", "alpha": true}
+          {
+            "format": "png",
+            "alpha": false
+          },
+          {
+            "format": "png",
+            "alpha": true
+          }
         ]
       }
     }
