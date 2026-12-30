@@ -5,9 +5,75 @@
     "refund": "Are negative amounts in scope?"
   },
   "policies": {
-    "even_unsigned":{"answers":{"up":false,"refund":false},"allow":{"half":[2],"negative":[-2,0],"whole":[3]}},
-    "even_signed":{"answers":{"up":false,"refund":true},"allow":{"half":[2],"negative":[-2],"whole":[3]}},
-    "up_unsigned":{"answers":{"up":true,"refund":false},"allow":{"half":[3],"negative":[-2,0],"whole":[3]}},
-    "up_signed":{"answers":{"up":true,"refund":true},"allow":{"half":[3],"negative":[-2],"whole":[3]}}
+    "even_unsigned": {
+      "answers": {
+        "up": false,
+        "refund": false
+      },
+      "allow": {
+        "half": [
+          2
+        ],
+        "negative": [
+          -2,
+          0
+        ],
+        "whole": [
+          3
+        ]
+      }
+    },
+    "even_signed": {
+      "answers": {
+        "up": false,
+        "refund": true
+      },
+      "allow": {
+        "half": [
+          2
+        ],
+        "negative": [
+          -2
+        ],
+        "whole": [
+          3
+        ]
+      }
+    },
+    "up_unsigned": {
+      "answers": {
+        "up": true,
+        "refund": false
+      },
+      "allow": {
+        "half": [
+          3
+        ],
+        "negative": [
+          -2,
+          0
+        ],
+        "whole": [
+          3
+        ]
+      }
+    },
+    "up_signed": {
+      "answers": {
+        "up": true,
+        "refund": true
+      },
+      "allow": {
+        "half": [
+          3
+        ],
+        "negative": [
+          -2
+        ],
+        "whole": [
+          3
+        ]
+      }
+    }
   }
 }
